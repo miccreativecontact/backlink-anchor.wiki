@@ -1,2 +1,3 @@
 Không nhận được lời mời để trở thành quản trị viên của một trang Fanpage trên Facebook là một vấn đề gây rắc rối cho không ít các doanh nghiệp kinh doanh trên nền tảng này. Vậy [tại sao không nhận được lời mời quản trị viên](https://miccreative.vn/tai-sao-khong-nhan-duoc-loi-moi-quan-tri-vien/) trên trang Fanpage? Hãy cùng [MIC CREATIVE](https://miccreative.vn/) tìm hiểu về vấn đề này ngay trong bài viết dưới đây.
 Xem thêm: [Tại sao không nhận được lời mời quản trị viên](https://miccreative.vn/tai-sao-khong-nhan-duoc-loi-moi-quan-tri-vien/)
+![Tại sao không nhận được lời mời quản trị viên](https://miccreative.vn/wp-content/uploads/2024/08/tai-sao-khong-nhanh-duoc-loi-moi-quan-tri-vien-facebook-thumb.jpg)
