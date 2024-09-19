@@ -1,0 +1,2 @@
+Từng là thương hiệu gắn bó với câu slogan "Nâng niu bàn chân Việt" qua nhiều thế hệ, Biti's dần bị lãng quên. Thế nhưng, với chiến dịch “Đi để trở về,” Biti’s Hunter đã vươn lên trở thành thương hiệu giày dép hàng đầu Việt Nam. Hãy cùng [MIC Creative](https://miccreative.vn/) tìm hiểu những [chiến dịch PR của Biti’s Hunter](https://miccreative.vn/chien-dich-pr-cua-bitis-hunter/) nhé. 
+https://miccreative.vn/chien-dich-pr-cua-bitis-hunter/
