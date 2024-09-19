@@ -1,0 +1,1 @@
+Chi phí luôn là mối quan tâm hàng đầu khi chạy quảng cáo trên Facebook. Vậy bạn đã thật sự hiểu rõ về bảng giá quảng cáo chưa? Hãy cùng [MIC Creative](https://miccreative.vn/) khám phá [bảng giá chạy quảng cáo Facebook](https://miccreative.vn/bang-gia-chay-quang-cao-facebook/) mới nhất qua bài viết dưới đây! https://miccreative.vn/bang-gia-chay-quang-cao-facebook/
