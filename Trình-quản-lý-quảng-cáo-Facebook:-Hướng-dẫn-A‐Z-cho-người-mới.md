@@ -1,0 +1,2 @@
+
+META mang đến công cụ [Trình quản lý quảng cáo Facebook](https://miccreative.vn/trinh-quan-ly-quang-cao-facebook/) để giúp bạn dễ dàng theo dõi và tối ưu chiến dịch quảng cáo. Nhưng nếu bạn mới làm quen, mọi thứ có thể hơi "khó nhằn". Đừng lo, [MIC Creative](https://miccreative.vn/) sẽ chỉ cho bạn cách làm chủ công cụ này một cách hiệu quả ngay trong bài viết dưới đây! Đọc thêm: https://miccreative.vn/trinh-quan-ly-quang-cao-facebook/
