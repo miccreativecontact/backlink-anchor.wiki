@@ -1,0 +1,1 @@
+Bực bội vì quảng cáo liên tục chen ngang khi lướt Facebook? Bạn muốn thưởng thức nội dung một cách liền mạch? [MIC Creative](https://miccreative.vn/) chia sẻ cho bạn 9 [ẩn quảng cáo trên Facebook](https://miccreative.vn/cach-an-quang-cao-tren-facebook/) hiệu quả, mang đến trải nghiệm mượt mà và thoải mái hơn. Đọc thêm: https://miccreative.vn/cach-an-quang-cao-tren-facebook/
