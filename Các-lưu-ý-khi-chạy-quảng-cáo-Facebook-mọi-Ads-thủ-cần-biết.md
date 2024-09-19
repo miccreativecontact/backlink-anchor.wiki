@@ -1,0 +1,2 @@
+Chạy quảng cáo Facebook là chìa khóa giúp doanh nghiệp và nhà bán lẻ tăng chuyển đổi. Nhưng làm sao để chạy hiệu quả thì không phải ai cũng biết. Trong bài viết này,  MIC Creative sẽ bật mí những [lưu ý khi chạy quảng cáo Facebook](https://miccreative.vn/cac-luu-y-khi-chay-quang-cao-facebook/) để ra doanh số mạnh mẽ, ai cũng cần nắm rõ.
+https://miccreative.vn/cac-luu-y-khi-chay-quang-cao-facebook/
