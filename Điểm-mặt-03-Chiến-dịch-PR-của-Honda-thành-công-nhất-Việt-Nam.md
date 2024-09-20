@@ -1,0 +1,1 @@
+Honda đã trở thành “Hãng xe máy quốc dân” trong lòng người Việt nhờ hàng loạt chiến dịch PR ấn tượng. Cùng [MIC Creative](https://miccreative.vn/) khám phá 3 [chiến dịch PR của Honda](https://miccreative.vn/chien-dich-pr-cua-honda/) thành công nhất, giúp khẳng định vị thế vững chắc tại thị trường Việt Nam! Đọc thêm: https://miccreative.vn/chien-dich-pr-cua-honda/
