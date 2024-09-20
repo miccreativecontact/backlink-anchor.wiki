@@ -1,0 +1,2 @@
+Truyền thông báo chí đóng vai trò thiết yếu trong xã hội hiện đại, mang đến thông tin, kiến thức và giải trí cho công chúng.  Vậy [báo chí truyền thông là gì](https://miccreative.vn/bao-chi-truyen-thong-la-gi/)? Hãy cùng [MIC Creative](https://miccreative.vn/) khám phá qua bài viết sau!
+https://miccreative.vn/bao-chi-truyen-thong-la-gi/
