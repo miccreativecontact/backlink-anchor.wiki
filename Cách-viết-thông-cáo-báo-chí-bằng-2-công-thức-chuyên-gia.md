@@ -1,0 +1,1 @@
+Bạn muốn tạo ra một thông cáo báo chí thu hút sự chú ý từ giới truyền thông và đạt được mục tiêu kinh doanh? Hãy cùng [MIC Creative](https://miccreative.vn/) tìm hiểu [cách viết thông cáo báo chí](https://miccreative.vn/cach-viet-thong-cao-bao-chi/) từ các chuyên gia, được chia sẻ trong bài viết này! Đọc thêm: https://miccreative.vn/cach-viet-thong-cao-bao-chi/
