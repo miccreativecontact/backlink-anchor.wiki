@@ -1,0 +1,1 @@
+Viết thông cáo báo chí hiệu quả đòi hỏi sự chuẩn bị kỹ, chính xác và ngắn gọn, khiến nhiều người dễ lúng túng không biết bắt đầu từ đâu. [MIC Creative](https://miccreative.vn/) đã tổng hợp 6 [mẫu thông cáo báo chí](https://miccreative.vn/mau-thong-cao-bao-chi/) cơ bản, dễ dàng áp dụng cho mọi doanh nghiệp. Đọc thêm: https://miccreative.vn/mau-thong-cao-bao-chi/
