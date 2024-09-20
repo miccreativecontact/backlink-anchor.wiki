@@ -1,0 +1,1 @@
+Pepsi, thương hiệu nước giải khát đình đám toàn cầu, đã để lại dấu ấn mạnh mẽ tại Việt Nam với loạt chiến dịch Marketing sáng tạo. Hãy cùng [MIC Creative](https://miccreative.vn/) khám phá 3 [chiến dịch PR của Pepsi](https://miccreative.vn/chien-dich-pr-cua-pepsi/) đem lại thành công rực rỡ nhất tại thị trường Việt Nam! Đọc thêm: https://miccreative.vn/chien-dich-pr-cua-pepsi/
