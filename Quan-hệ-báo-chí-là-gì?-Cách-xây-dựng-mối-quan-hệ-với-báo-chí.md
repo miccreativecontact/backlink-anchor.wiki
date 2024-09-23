@@ -1,0 +1,2 @@
+Trong thời đại bùng nổ thông tin, quan hệ báo chí là chìa khóa giúp doanh nghiệp truyền tải thông điệp hiệu quả đến công chúng. Vậy [quan hệ báo chí](https://miccreative.vn/quan-he-bao-chi-la-gi/) là gì và làm sao để xây dựng mối quan hệ vững bền? Cùng [MIC Creative](https://miccreative.vn/) khám phá ngay trong bài viết sau!
+https://miccreative.vn/quan-he-bao-chi-la-gi/
