@@ -1,0 +1,1 @@
+PR và Marketing là hai khái niệm thường bị nhầm lẫn. Để giúp bạn phân biệt rõ, [MIC Creative](https://miccreative.vn/) sẽ phân tích chi tiết điểm giống và khác nhau giữa [PR và Marketing](https://miccreative.vn/pr-va-marketing/) một cách dễ hiểu nhất trong bài viết này. https://miccreative.vn/pr-va-marketing/
