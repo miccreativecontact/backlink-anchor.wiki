@@ -1,0 +1,1 @@
+Để xây dựng danh tiếng vững mạnh trong lòng khách hàng và cộng đồng, PR là yếu tố then chốt cho mọi doanh nghiệp. Trong bài viết này, [MIC Creative](https://miccreative.vn/) sẽ cùng bạn khám phá cách xây dựng và tối ưu [chiến lược PR](https://miccreative.vn/chien-luoc-pr/) hiệu quả, giúp nâng tầm thương hiệu. https://miccreative.vn/chien-luoc-pr/
