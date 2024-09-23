@@ -1,0 +1,2 @@
+Booking quảng cáo là yếu tố quan trọng trong chiến lược marketing hiện đại, đặc biệt khi truyền thông số và các nền tảng trực tuyến ngày càng phát triển mạnh mẽ. Hãy cùng [MIC Creative](https://miccreative.vn/) khám phá khái niệm và 6 hình thức [booking quảng cáo](https://miccreative.vn/booking-quang-cao/) phổ biến nhất ngay dưới đây!
+https://miccreative.vn/booking-quang-cao/
