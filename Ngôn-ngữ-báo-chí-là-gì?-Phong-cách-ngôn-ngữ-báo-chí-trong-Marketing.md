@@ -1,0 +1,2 @@
+Để tạo ra những thông cáo báo chí và bài truyền thông marketing thu hút người đọc, các Marketer cần nắm vững phong cách ngôn ngữ báo chí. Vậy [phong cách ngôn ngữ báo chí](https://miccreative.vn/phong-cach-ngon-ngu-bao-chi/) là gì? Cùng [MIC Creative](https://miccreative.vn/) khám phá ngay trong bài viết này!
+ https://miccreative.vn/phong-cach-ngon-ngu-bao-chi/
